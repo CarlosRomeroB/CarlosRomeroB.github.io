@@ -5,7 +5,7 @@ title: Carlos Romero Blázquez
 I am a Ph.D. candidate in Economics at LMU Munich (since October 2024). My research focuses on innovation, trade and geoeconomics.
 
 <p class="lead-meta"><strong>Supervisors:</strong> <a href="https://www.monika-schnitzer.com/">Monika Schnitzer</a> · <a href="https://sites.google.com/view/carsteneckel/home">Carsten Eckel</a> · <a href="https://sites.google.com/site/clsteinwender/">Claudia Steinwender</a><br>
-<strong>Languages:</strong> Spanish (native) · German (native-like) · English, French, Italian (fluent)</p>
+<strong>Languages:</strong> <img src="assets/img/spain.png" width="18" style="vertical-align:-2px" alt="Spanish" title="Spanish (native)"> <img src="assets/img/germany.jpeg" width="18" style="vertical-align:-2px" alt="German" title="German (native-like)"> <img src="assets/img/uk.png" width="18" style="vertical-align:-2px" alt="English" title="English (fluent)"> <img src="assets/img/france.jpeg" width="18" style="vertical-align:-2px" alt="French" title="French (fluent)"> <img src="assets/img/italy.png" width="18" style="vertical-align:-2px" alt="Italian" title="Italian (fluent)"></p>
 
 <!--
 ## News
