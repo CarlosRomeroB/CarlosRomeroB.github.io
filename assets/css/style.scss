@@ -1,0 +1,7 @@
+---
+---
+
+@import "jekyll-theme-minimal";
+
+/* Hide theme footer and GitHub profile link */
+header .view, footer { display: none; }
